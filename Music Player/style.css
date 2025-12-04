@@ -1,0 +1,41 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.player-container {
+    width: 350px;
+    text-align: center;
+}
+
+.now-playing img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.controls button {
+    padding: 10px 15px;
+    margin: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#playlist li, #favoritesList li, #recentList li {
+    padding: 8px;
+    background: #222;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#playlist li:hover, #favoritesList li:hover {
+    background: #333;
+}
+
+input[type="range"] {
+    width: 100%;
+}
